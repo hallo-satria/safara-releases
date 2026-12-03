@@ -1,1 +1,9 @@
-
+{
+  "latest_version": "5.2.0",
+  "download_url": "https://github.com/hallo-satria/safara-releases/releases/download/v5.2.0/Safara_v5.2.0",
+  "sha256": "isi_hash_sha256_di_sini",
+  "release_notes": [
+    "Menambah Fitur SPPD",
+    "Perbaikan Bug"
+  ]
+}
