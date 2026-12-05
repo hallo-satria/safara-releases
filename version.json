@@ -1,8 +1,9 @@
 {
-  "latest_version": "5.2.1",
-  "download_url": "https://github.com/hallo-satria/safara-releases/releases/download/v5.2.1/Safara_v5.2.1.exe",
-  "sha256": "2370B01DB371A54B74DF6A7AB3B780CFEC207C2F7261F238D18B3096F81E056B",
+  "latest_version": "5.2.2",
+  "download_url": "https://github.com/hallo-satria/safara-releases/releases/download/v5.2.2/Safara_v5.2.2.exe",
+  "sha256": "AB1BD43F55CBA68D9A50E6AB5D0949EB405F01ACFC53ED976B6D106362BFF644",
   "release_notes": [
-    "Perbaikan Bug"
+    "Perbaikan Bug Koneksi Pembaruan",
+    "Perbaikan Bug Kota Penandatangan dibukti pembayaran"
   ]
 }
