@@ -1,9 +1,8 @@
 {
-  "latest_version": "5.4.0",
-  "download_url": "https://github.com/hallo-satria/safara-releases/releases/download/v5.4.0/Safara_v5.4.0.exe",
-  "sha256": "b97120811b7e171e0fab0989e9ab032f7ab58b26b03d33785c99802baa2170ec",
+  "latest_version": "5.5.1",
+  "download_url": "https://github.com/hallo-satria/safara-releases/releases/download/v5.5.1/Safara_v5.5.1.exe",
+  "sha256": "112acd1e83263dc1043da63a45e4a097ec9f7f9754d586348d6bb7bbe39916c7",
   "release_notes": [
-    "Perbaikan Bug Koneksi Pembaruan",
-    "Penambahan Fitur Filter Jenis Transaksi"
+    "Perbaikan dan peningkatan. Penambahan Fitur."
   ]
 }
